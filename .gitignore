@@ -1,0 +1,13 @@
+Release/
+Debug/
+CSSBase/
+*.user
+*.suo
+*.obj
+*.pdb
+*.dll
+*.exp
+*.lib
+*.iobj
+*.ipdb
+.vs/
