@@ -26,6 +26,6 @@ Interwebz CS:GO base with local configs, `-insecure` bypass, and AntiDLL-friendl
 - Use `-insecure` in launch options
 
 ## Credits
-- Original Interwebz base (rifk kolo & gt3x)
+- Original [Interwebz base](https://github.com/mr-nv/interwebz-csgo) (rifk kolo & gt3x)
 - Insecure bypass + FireEvent hook pattern from [delusional-fix](https://github.com/remelt/delusional-fix/)
 - AntiDLL context: [JDW1337/AntiDLL](https://github.com/JDW1337/AntiDLL)
